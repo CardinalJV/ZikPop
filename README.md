@@ -12,7 +12,7 @@
   <img src="https://raw.githubusercontent.com/CardinalJV/CardinalJV/main/assets/logo-swift/photokit-96x96_2x.png" alt="Logo PhotoKit" title="PhotoKit" width="68.5" height="68.5"/></a>
 <a href="https://developer.apple.com/av-foundation/"> 
   <img src="https://raw.githubusercontent.com/CardinalJV/CardinalJV/main/assets/logo-swift/avfoundation-96x96_2x.png" alt="Logo AVFoundation" title="AVFoundation" width="68.5" height="68.5"/></a>
-<a href="https://developer.apple.com/av-foundation/"> 
+<a href="https://developer.apple.com/storekit/"> 
   <img src="https://raw.githubusercontent.com/CardinalJV/CardinalJV/main/assets/logo-swift/storekit-96x96_2x.png" alt="Logo StoreKit" title="StoreKit" width="68.5" height="68.5"/></a>
 
 # ZikPop
